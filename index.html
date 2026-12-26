@@ -4,36 +4,45 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mahyar Farzi, IT System Administrator</title>
-<meta name="claude:search" content="A one-page online CV for Mahyar Farzi, an IT system administrator. It shows skills, work experience, education, certifications, languages and contact links, in a clean blue layout with light and dark modes.">
+<meta name="claude:search" content="A one-page online CV for Mahyar Farzi, an IT system administrator. It shows skills, work experience, education, certifications, languages and contact links, in a dark grey layout with teal and amber accents.">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f7f9fc;--ink:#14213d;--muted:#52607a;--blue:#1455c0;--line:#d5ddea;--led:#1f9d63;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1728;--ink:#e8eefb;--muted:#a3b1cc;--blue:#7fb0ff;--line:#2a3854;--led:#4fd394;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0f1728;--ink:#e8eefb;--muted:#a3b1cc;--blue:#7fb0ff;--line:#2a3854;--led:#4fd394;color-scheme:dark}
+:root{--bg:#17191c;--card:#212428;--ink:#eef0f2;--muted:#a9b0b8;--blue:#4fd1c5;--line:#373c43;--led:#f2b84b;color-scheme:dark;background:var(--bg);box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
 *{box-sizing:inherit;margin:0;padding:0}
-body{background:var(--bg);color:var(--ink);font:400 1rem/1.6 "IBM Plex Sans",system-ui,sans-serif}
-main{max-width:56rem;margin:auto;padding:3rem 1.25rem}
-a{color:var(--blue)}
+body{background:var(--bg);color:var(--ink);font:400 1rem/1.65 "IBM Plex Sans",system-ui,sans-serif}
+main{max-width:60rem;margin:auto;padding:2rem 1.25rem 3rem}
+header{border:1px solid var(--line);border-radius:1rem;padding:clamp(1.5rem,5vw,3rem);background:linear-gradient(var(--line) 1px,transparent 1px) 0 0/100% 2rem,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/2rem 100%,var(--card);box-shadow:inset 0 0 8rem 3rem var(--card)}
 h1{font-size:clamp(2.6rem,9vw,4.5rem);line-height:1.05;letter-spacing:-.02em}
 .role{font-size:1.35rem;color:var(--blue);font-weight:500;margin:.5rem 0 1rem}
 p{max-width:65ch}
 .status{margin:1.25rem 0}
-.status::before{content:"";display:inline-block;width:.6rem;height:.6rem;border-radius:50%;background:var(--led);margin-right:.6rem}
+.status::before{content:"";display:inline-block;width:.6rem;height:.6rem;border-radius:50%;background:var(--led);box-shadow:0 0 .7rem var(--led);margin-right:.6rem}
 nav{display:flex;flex-wrap:wrap;gap:.75rem}
-nav a{border:1.5px solid var(--blue);border-radius:.3rem;padding:.45rem 1rem;text-decoration:none;font-weight:500}
+nav a{border:1.5px solid var(--blue);border-radius:.5rem;padding:.55rem 1.2rem;color:var(--blue);text-decoration:none;font-weight:500}
 nav a:first-child{background:var(--blue);color:var(--bg)}
-section{display:grid;grid-template-columns:11rem 1fr;gap:1.5rem;border-top:1px solid var(--line);padding-top:2rem;margin-top:2.5rem}
-h2{font-size:1.15rem}
-h3{font-size:1.05rem}
-.when{color:var(--muted);font-size:.92rem;margin-bottom:.5rem}
+nav a:hover{filter:brightness(1.2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:.75rem;overflow:hidden;margin-top:1rem}
+.stats div{background:var(--card);padding:1rem 1.25rem}
+.stats b{display:block;font-size:1.8rem;color:var(--led);line-height:1.2}
+.stats span{color:var(--muted);font-size:.9rem}
+section{margin-top:3rem}
+h2{font-size:1.5rem;margin-bottom:1.25rem}
+h3{font-size:1.1rem}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1rem}
+dl div{background:var(--card);border:1px solid var(--line);border-radius:.75rem;padding:1.25rem}
+dt{font-weight:700;margin-bottom:.75rem}
+dd{display:flex;flex-wrap:wrap;gap:.4rem}
+dd span{border:1px solid var(--line);border-radius:.4rem;padding:.1rem .6rem;font-size:.88rem;color:var(--muted)}
+.when{color:var(--muted);font-size:.92rem;margin-bottom:.75rem}
+.job{position:relative;border-left:2px solid var(--line);padding:0 0 2rem 1.5rem}
+.job::before{content:"";position:absolute;left:-.45rem;top:.45rem;width:.8rem;height:.8rem;border-radius:50%;background:var(--blue)}
 ul{padding-left:1.1rem}
 li{margin-bottom:.35rem}
-dl div{margin-bottom:.9rem}
-dt{font-weight:700}
-dd{color:var(--muted)}
-.job+.job{margin-top:2rem}
-@media(max-width:40rem){section{grid-template-columns:1fr;gap:1rem}}
-@media print{nav{display:none}main{padding:0}}
+li::marker{color:var(--blue)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem}
+.cols section{background:var(--card);border:1px solid var(--line);border-radius:.75rem;padding:1.25rem;margin-top:0}
+.cols{margin-top:1rem}
+@media print{:root{--bg:#fff;--card:#fff;--ink:#14213d;--muted:#52607a;--blue:#1455c0;--line:#d5ddea;color-scheme:light}nav{display:none}}
 </style>
 </head>
 <body>
@@ -45,15 +54,16 @@ dd{color:var(--muted)}
 <p class="status">Based in Tehran. Open to relocation to Germany, work permit sponsorship required.</p>
 <nav><a href="mailto:mahyar.farzi72@gmail.com">Email me</a><a href="https://linkedin.com/in/mahyar-farzi-889b51195" target="_blank" rel="noopener">LinkedIn profile</a></nav>
 </header>
+<div class="stats"><div><b>5+</b><span>years of experience</span></div><div><b>10–12</b><span>Windows servers</span></div><div><b>30+</b><span>users supported</span></div><div><b>15</b><span>SIP extensions set up</span></div></div>
 
 <section><h2>Skills</h2><dl>
-<div><dt>Windows Server</dt><dd>Windows Server 2019, 2016 and 2012, Active Directory, Group Policy, DNS, DHCP, file server and permissions</dd></div>
-<div><dt>Network and security</dt><dd>TCP/IP, Sophos Firewall, Kerio Control, NAT, port forwarding, web filtering</dd></div>
-<div><dt>Virtualization and backup</dt><dd>VMware ESXi (basic), Veeam Backup, restore and data recovery, Windows Server Backup</dd></div>
-<div><dt>Automation</dt><dd>Windows PowerShell (intermediate)</dd></div>
-<div><dt>VoIP</dt><dd>Issabel PBX, SIP, Grandstream IP phones</dd></div>
-<div><dt>Support</dt><dd>Helpdesk, remote support, 1st and 2nd level, workstation setup, hardware troubleshooting</dd></div>
-<div><dt>Web and workflow</dt><dd>WordPress, cPanel, corporate email administration, ProcessMaker (BPM)</dd></div>
+<div><dt>Windows Server</dt><dd><span>Windows Server 2019, 2016, 2012</span><span>Active Directory</span><span>Group Policy</span><span>DNS</span><span>DHCP</span><span>file server and permissions</span></dd></div>
+<div><dt>Network and security</dt><dd><span>TCP/IP</span><span>Sophos Firewall</span><span>Kerio Control</span><span>NAT</span><span>port forwarding</span><span>web filtering</span></dd></div>
+<div><dt>Virtualization and backup</dt><dd><span>VMware ESXi (basic)</span><span>Veeam Backup</span><span>restore and data recovery</span><span>Windows Server Backup</span></dd></div>
+<div><dt>Automation</dt><dd><span>Windows PowerShell (intermediate)</span></dd></div>
+<div><dt>VoIP</dt><dd><span>Issabel PBX</span><span>SIP</span><span>Grandstream IP phones</span></dd></div>
+<div><dt>Support</dt><dd><span>Helpdesk</span><span>remote support</span><span>1st and 2nd level</span><span>workstation setup</span><span>hardware troubleshooting</span></dd></div>
+<div><dt>Web and workflow</dt><dd><span>WordPress</span><span>cPanel</span><span>corporate email administration</span><span>ProcessMaker (BPM)</span></dd></div>
 </dl></section>
 
 <section><h2>Experience</h2><div>
@@ -78,6 +88,7 @@ dd{color:var(--muted)}
 </ul></div>
 </div></section>
 
+<div class="cols">
 <section><h2>Education</h2><div><h3>BSc, Software Engineering</h3><p>Islamic Azad University, North Tehran Branch</p><p class="when">2016 to 2021</p></div></section>
 
 <section><h2>Training</h2><ul>
@@ -86,6 +97,7 @@ dd{color:var(--muted)}
 </ul></section>
 
 <section><h2>Languages</h2><ul><li>Persian: native</li><li>English: upper-intermediate (B2)</li><li>German: beginner (A1), currently learning</li></ul></section>
+</div>
 </main>
 </body>
 </html>
